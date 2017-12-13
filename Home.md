@@ -15,14 +15,14 @@ Compiling PhysiBoSS</h2>
 <p> PhysiBoSS should be compatible with most Linux and MacOS systems. For Windows operating system or others non compatible systems, a Docker version will be proposed soon. C++ compiler with OpenMP support is required. </p>
 <p>First, install and compile <code>MaBoSS</code>, by going into the <code>MaBoSS</code> directory and type 'make'. Or directly type 'make maboss' in the main <code>PhysiBoSS</code> directory. Then type 'make' in the main directory to compile everything. The executables will be created in the 'bin' directory if all goes well. It requires a recent version of c++, at least c++11. Can be compiled in Debug, Release or Proliling modes, to set in the <code>Makefile</code> file, default is Release mode which is the fastest mode.</p>
 <p> Summary of the steps to download and install PhysiBoSS on Linux system:
-<code>
+<pre>
 git clone https://github.com/gletort/PhysiBoSS.git
 cd PhysiBoSS
 cd MaBoSS
 make
 cd ..
 make
-</code>
+</pre>
 </p>
 
 <p>To generate/update code specific documentation, type 'make doc' in the main directory. The documentation is generated with <code>doxygen</code>, it can be configured in the <code>Doxyfile</code> file present in this directory.
