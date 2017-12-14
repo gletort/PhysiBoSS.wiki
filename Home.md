@@ -64,7 +64,7 @@ Input parameter file</h3>
 </pre><p> Complete examples of parameter files are given with the release of PhysiBoSS.</p>
 <h2><a class="anchor" id="sub1"></a>
 Create initial file</h2>
-<p>Simulation can be loaded from a given initial file containing the position of all initial cells, their state, size... With <code>PhysiBoSS</code> code, an executable <code>PhysiBoSS_CreateInitTxtFile</code> is given, which allows the user to create a .txt file containing those informations for given parameters and chosen modes (e.g. a sphere of radius 300 µm). See the page <a class="el" href="init.html">PhysiBoSS_CreateInitTxtFile</a> for more informations on what it can do and how to use it.</p>
+<p>Simulation can be loaded from a given initial file containing the position of all initial cells, their state, size... With <code>PhysiBoSS</code> code, an executable <code>PhysiBoSS_CreateInitTxtFile</code> is given, which allows the user to create a .txt file containing those informations for given parameters and chosen modes (e.g. a sphere of radius 300 µm). See the page <a class="el" href="PhysiBoSS_CreateInitTxtFile.html">PhysiBoSS_CreateInitTxtFile</a> for more informations on what it can do and how to use it.</p>
 <p>It's also possible to write ones own file from a binary image like it was done to generate the initial state of the example image above. <br/>
  Format of the file should be a semi-colon separated columns file (';'), similar to what a simulation with output. Then it is possible to use an output of a previous simulation as the input initial file. Columns of the file are Time;ID;x;y;z;radius;volumetotal;volumenuclearsolid....</p>
 <h2><a class="anchor" id="sub2"></a>
