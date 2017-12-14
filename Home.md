@@ -98,7 +98,7 @@ Visualization</h2>
  
 <h1> Examples</h1>
 <ul>
-<li>Step by step simulation of a sphere of 100 µm of radius of active cells, under TNF injection: <a class="el" href="spheroid_ex.html">see here</a>.</li>
+<li>Step by step simulation of a sphere of 100 µm of radius of active cells, under TNF injection: <a class="el" href="Example_Spheroid_TNF">see here</a>.</li>
 </ul>
 <h1><a class="anchor" id="sce"></a>
 Future development</h1>
