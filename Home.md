@@ -8,6 +8,27 @@ Presentation</h1>
 <p> <br/>
 
 3 executables are proposed in the PhysiBoSS release: <code>PhysiBoSS</code> which handles the actual simulation, <code>PhysiBoSS_CreateInitTxtFile</code> which offers the possibility to automatically generate an initial state of the simulation file and <code>PhysiBoSS_Plot</code> which allows the user to create an svg file showing a snapshot of the simulation at a specific time point.</p>
+
+<p> Overview:
+
+[How to use](#how-to-use):
+
+ * [Compiling PhysiBoSS](#compiling-physiboss)
+ * [Running one simulation](#running-one-simulation)
+ * [Create initial file](#create-initial-file)
+ * [Plot a given time point](#plot-a-given-time-point)
+ * [Visualization](#visualization)
+
+[Examples](#examples)
+
+[Future development](#future-development)
+
+[Availability/License](#availabilitylicense)
+
+[References/Links](#referenceslinks)
+
+</p>
+
 <h1><a class="anchor" id="sec2"></a>
 How to use</h1>
 <h2><a class="anchor" id="sub"></a>
@@ -69,16 +90,13 @@ Create initial file</h2>
  Format of the file should be a semi-colon separated columns file (';'), similar to what a simulation with output. Then it is possible to use an output of a previous simulation as the input initial file. Columns of the file are Time;ID;x;y;z;radius;volumetotal;volumenuclearsolid....</p>
 <h2><a class="anchor" id="sub2"></a>
 Plot a given time point</h2>
-<p>The executable <code>PhysiBoSS_Plot</code> given with the release allows the user to plot, directly from the command line, a specific time point of the simulation after it was runned. The time point must have been saved in 'output' directory, and will be plot as a .svg file. Options can be specified. See more informations about <code>PhysiBoSS_Plot</code> and how to use it <a class="el" href="plot.html">here</a></p>
+<p>The executable <code>PhysiBoSS_Plot</code> given with the release allows the user to plot, directly from the command line, a specific time point of the simulation after it was runned. The time point must have been saved in 'output' directory, and will be plot as a .svg file. Options can be specified. See more informations about <code>PhysiBoSS_Plot</code> and how to use it <a class="el" href="PhysiBoSS_Plot">here</a></p>
 <h2><a class="anchor" id="para"></a>
 Visualization</h2>
 <p>To visualize 3D+t results of the simulations, we used the software <code>Paraview</code> which allows for high flexibility and intereactive viewing options. We proposed within <code>PhysiBoSS</code> release paraview state files to directly set-up the visualization from <code>PhysiBoSS's</code> output files to <code>Paraview</code>. See the image below for an example of how using <code>Paraview</code> look with our state file proposed:</p>
- <style>div.image img[src="paraview.png"]{width:550px;}</style>  <div class="image">
-<img src="paraview.png" alt="paraview.png"/>
-<div class="caption">
-Example of visualization using Paraview and our state file sphere_quarter.pvsm</div></div>
- <h1><a class="anchor" id="sec"></a>
-Examples</h1>
+[[https://github.com/gletort/PhysiBoSS/blob/master/doc/imgs/paraview.png|alt=Visualization with Paraview]]
+ 
+<h1> Examples</h1>
 <ul>
 <li>Step by step simulation of a sphere of 100 µm of radius of active cells, under TNF injection: <a class="el" href="spheroid_ex.html">see here</a>.</li>
 </ul>
