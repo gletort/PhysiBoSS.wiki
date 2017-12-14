@@ -113,7 +113,7 @@ Availability/License</h1>
 <p>PhysiBoSS is totally open-source, in the hope that it will be used by other team and improved or developped by other users. If you are interested in working with/on it, please don't hesitate to contact us.</p>
 <p>All source code is freely available and can be modified by third-parts. Please, cite the original publications of PhysiBoSS and PhysiCell if you use it. Refer to the licenses in 'Licenses' folder of this repository for more informations.
 
-References/Links</h1>
+<h1>References/Links</h1>
 <p>For PhysiCell: </p>
 <ul>
 <li><a href="http://physicell.mathcancer.org">Paul Macklin's lab website </a> </li>
