@@ -1,4 +1,4 @@
 
 ***
-contact: PhysiBoSS@gmail.com
+contact: physiboss@gmail.com
 ***
