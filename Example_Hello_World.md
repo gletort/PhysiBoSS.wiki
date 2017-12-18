@@ -1,6 +1,6 @@
 <h1>Example: Hello World under TNF treatment </h1>
 
-<div class="textblock"><p>Step-by-step example of running a simulation with PhysiBoSS: growth of a cell population, initially shaped as "Hello World" under TNF injection</p>
+<div class="textblock"><p>Step-by-step example of running a simulation with PhysiBoSS: growth of a cell population, initially shaped as "Hello World" under TNF injection.</p>
 <p>In this example, we showed all the steps required to simulate the growth of a population with customized initial configuration under TNF injection, with the necessary files provided so that it can be reproduced by the user.</p>
 
 [Preparation](#preparation)
@@ -39,7 +39,7 @@ Fields that must be initialised are:
 The format of this initial file is dictated by the format of the output files: as such, an already runned simulation can be used as an initial file state.
 </p>
 
-<p> Note: to create this file, we used a binary image of 'Hello World', and generated an initial file by placing randomly cells on the positive area on the image </p>. 
+<p> Note: to create this file, we used a binary image of 'Hello World', and generated an initial file by placing randomly cells on the positive area on the image. </p> 
 
 <h2>Run the simulation</h2>
 <p>To run the simulation, open a Terminal window in the (here <code>run0</code>) folder of the simulation and call <code>PhysiBoSS</code> executable: </p>
@@ -49,6 +49,8 @@ The format of this initial file is dictated by the format of the output files: a
 <code>path_to_PhysiBoSS/bin/PhysiBoSS -p parameters.xml &gt; msg.txt </code>
 
 <p>Output files are written in the two output folders, and svg snaphots can be written at given frequency to directly visualize the simulation evolution.</p>
+
+<p> This simulation was runned in about half an hour. </p>
 
 <h2>Visualize the results</h2>
 <p>To visualize 3D+t results of the simulations, we used the software <code>Paraview</code> which allows for high flexibility and intereactive viewing options. In the files available for this example, the state file <code>example_hello_world.pvsm</code> contains the setting-up of paraview to draw the output files in 3D view. To use it, open <code>Paraview</code>, click on <code></code>( File -&gt; Load State...) and select the state file <code>example_spheroid_TNF.pvsm</code>. Then a window to choose the files to visualize will pop up, select in the output folder of the simulation the cells files stack. </p>
