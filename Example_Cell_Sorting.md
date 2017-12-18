@@ -1,6 +1,6 @@
 <h1>Example: Cell sorting by differential adhesion </h1>
 
-<div class="textblock"><p>Step-by-step example of running a simulation with PhysiBoSS: spontaneous cell sorting due to differences in cell adhesion strength </p>
+<div class="textblock"><p>Step-by-step example of running a simulation with PhysiBoSS: spontaneous cell sorting due to differences in cell adhesion strength. </p>
 <p>In this example, we showed all the steps required to simulate the mechanical sorting of cell from two different cell lines, with the necessary files provided so that it can be reproduced by the user.</p>
 
 [Preparation](#preparation)
@@ -31,7 +31,9 @@ A <code>run</code> folder must contain the parameter XML file. It can also conta
 <p> During the simulations, summary informations are printed to the terminal (initialisation, number of cells dividing, dying, time spent...). It can be more convenient to redirect it to an other file to supress any output when running multiple simulations at once: </p>
 <code>path_to_PhysiBoSS/bin/PhysiBoSS -p parameters.xml &gt; msg.txt </code>
 
-<p>Output files are written in the two output folders, and svg snaphots can be written at given frequency to directly visualize the simulation evolution.</p>
+<p>Output files are written in the two output folders, and svg snapshots can be written at given frequency to directly visualize the simulation evolution.</p>
+
+<p> This simulation took less than 1 min to run on our cluster. </p>
 
 <h2>Visualize the results</h2>
 <p>To visualize 3D+t results of the simulations, we used the software <code>Paraview</code> which allows for high flexibility and intereactive viewing options. In the files available for this example, the state file <code>example_hello_world.pvsm</code> contains the setting-up of paraview to draw the output files in 3D view. To use it, open <code>Paraview</code>, click on <code></code>( File -&gt; Load State...) and select the state file <code>example_cell_sorting.pvsm</code>. Then a window to choose the files to visualize will pop up, select in the output folder of the simulation the passive cells files stack first, then the active cells stack. </p>
