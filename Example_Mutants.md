@@ -72,6 +72,8 @@ In this example, we have 3 cell lines, with one without mutation (WT, blue); one
 
 <p>Output files are written in the two output folders, and svg snapshots can be written at given frequency to directly visualize the simulation evolution.</p>
 
+<p> This simulation was runned in less than 10 min. </p>
+
 <h2>Visualize the results</h2>
 <p>To visualize 3D+t results of the simulations, we used the software <code>Paraview</code> which allows for high flexibility and intereactive viewing options. In the files available for this example, the state file <code>example_mutants.pvsm</code> contains the setting-up of paraview to draw the output files in 3D view. To use it, open <code>Paraview</code>, click on <code></code>( File -&gt; Load State...) and select the state file <code>example_cell_sorting.pvsm</code>. Then a window to choose the files to visualize will pop up, select in the output folder of the simulation the active cell file stack. </p>
 
