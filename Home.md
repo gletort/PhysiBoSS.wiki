@@ -97,9 +97,9 @@ Visualization</h2>
 [[https://github.com/gletort/PhysiBoSS/blob/master/doc/imgs/paraview.png|alt=Visualization with Paraview]]
  
 <h1> Examples</h1>
-<ul>
 <li>Step by step simulation of a sphere of 100 µm of radius of active cells, under TNF injection: <a class="el" href="Example_Spheroid_TNF">see here</a>.</li>
-</ul>
+<li>Step by step simulation of cell population with initial 'Hello World' shape, under TNF injection: <a class="el" href="Example_Hello_World">see here</a>.</li>
+
 <h1><a class="anchor" id="sce"></a>
 Future development</h1>
 <ul>
