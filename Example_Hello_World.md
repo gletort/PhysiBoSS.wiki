@@ -1,4 +1,4 @@
-<h1>Example: Hello World growth under TNF treatment </h1>
+<h1>Example: Hello World under TNF treatment </h1>
 
 <div class="textblock"><p>Step-by-step example of running a simulation with PhysiBoSS: growth of a cell population, initially shaped as "Hello World" under TNF injection</p>
 <p>In this example, we showed all the steps required to simulate the growth of a population with customized initial configuration under TNF injection, with the necessary files provided so that it can be reproduced by the user.</p>
