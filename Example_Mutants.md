@@ -16,7 +16,7 @@
 <h2>Preparation</h2>
 <p> We are simulating here a spheroid of active cells from three cell lines (blue, white and red). The three cell lines are mechanically identical (in the parameter files, all their <code>cell_properties</code> parameters are the same. It can be easily modified for more complex simulations.</p>
 
-<p>First the simulation folder must be prepared. We used a precise organization of the simulation to be able to automatize the creation, running and analyse of numerous simulations. The main folder (called in this example <code>example_mutants</code>) contains the <code>run*</code> folders. </p>
+<p>First the simulation folder must be prepared. We used a precise organization of the simulation to be able to automatize the creation, running and analyse of numerous simulations. The main folder (called in this example <code>example_mutants</code>) contains the <code>run*</code> folders and the <code>BN</code> folder. </p>
 
 <p>
 Each run folder contain an individual simulation. This is especially usefull to simulate a similar condition, with only one parameter changing in each run folder, or all the same to repeat it for robutness. In this example, we did two similar runs (<code>run0, run1</code> folder). <br/>
@@ -25,6 +25,10 @@ A <code>run</code> folder must contain the parameter XML file.
 To specify different parameters for each cell line, there are two <code>cell_properties</code> elements in the parameter file and their order in the parameter file defines the corresponding cell line (the first <code> cell_properties</code> element defined the cell line 0, the second one the cell line 1...). Here, we kept the same values for all cell lines. <br/>
 
 It can also contains the initial configuration file, as in this example <code>init.txt</code>. It was created with the <code>PhysiBoSS_CreateInitTxtFile</code> executable, with an option to initialize 3 types of cell with equal probabilities (0.33). The two output subfolders <code>output</code> and <code>microutput</code> that will be used by <code>PhysiBoSS</code> to write the results files must be present.
+</p>
+
+<p>
+The <code>BN</code> folder contains two files, <code>bn_conf.cfg</code> and <code>bn_nodes.bnd</code> which are MaBoSS configuration files of a boolean network. In this example, the network used is the Cell Fate boolean network used in PhysiBoSS publication.
 </p>
 
 <h2>Mutant definition</h2>
