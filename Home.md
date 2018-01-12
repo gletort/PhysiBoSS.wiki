@@ -97,11 +97,12 @@ Visualization</h2>
 <p>To visualize 3D+t results of the simulations, we used the software <code>Paraview</code> which allows for high flexibility and intereactive viewing options. We proposed within <code>PhysiBoSS</code> release paraview state files to directly set-up the visualization from <code>PhysiBoSS's</code> output files to <code>Paraview</code>. See the image below for an example of how using <code>Paraview</code> look with our state file proposed:</p>
 [[https://github.com/gletort/PhysiBoSS/blob/master/doc/imgs/paraview.png|alt=Visualization with Paraview]]
  
-<h1> Examples</h1>
+<h1>Examples</h1>
 <li>Step by step simulation of a sphere of 100 µm of radius of active cells, under TNF injection: <a class="el" href="Example_Spheroid_TNF">see here</a>.</li>
 <li>Step by step simulation of cell population with initial 'Hello World' shape, under TNF injection: <a class="el" href="Example_Hello_World">see here</a>.</li>
 <li>Step by step simulation of cell sorting by differential adhesion, <a class="el" href="Example_Cell_Sorting">see here</a>.</li>
 <li>Step by step simulation of cell population composed of 3 different mutants <a class="el" href="Example_Mutants">see here</a>.</li>
+<li>Step by step simulation of cell population surrounded by degradable ECM, constraining the growth of the population<a class="el" href="Example_Cells_With_ECM">see here</a>.</li>
 
 <h1><a class="anchor" id="sce"></a>
 Future development</h1>
