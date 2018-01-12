@@ -27,7 +27,7 @@ It also contains the file <code>ecm.txt</code> which defines the repartition of 
 
 <p>Output files are written in the two output folders, and svg snaphots can be written at given frequency to directly visualize the simulation evolution.</p>
 
-<p> This simulation took around 30 min to run on our cluster. </p>
+<p> This simulation took around 5 min to run on our cluster. </p>
 
 <h2>Visualize the results</h2>
 <p>To visualize 3D+t results of the simulations, we used the software <code>Paraview</code> which allows for high flexibility and intereactive viewing options. In the files available for this example, the state file <code>withECM.pvsm</code> contains the setting-up of paraview to draw the output files in 3D view. To use it, open <code>Paraview</code>, click on <code></code>( File -&gt; Load State...) and select the state file <code>withECM.pvsm</code>. Then a window to choose the files to visualize will pop up, with two rows. In the first row, select the output folder of the simulation the cells files stack. In the second row, select in the <code>microutput</code> folder the ecm files stack. </p>
