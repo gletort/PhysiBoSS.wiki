@@ -27,5 +27,7 @@ On CentOS, you can directly install the development tools with `yum groupinstall
 ## Errors on MacOS
 You need to have a c++ compiler compatible with OpenMP. On MacOS, it is not always straightforward. If you got the error `-fopenmp not found` while compiling PhysiBoSS (second `make`), you need to install it. You can refer to this [page](http://www.mathcancer.org/blog/setting-up-gcc-openmp-on-osx-homebrew-edition/) for detailed tutorial on how setting up gcc with OpenMP support.
 
+to write: g++-7 errors
+
 ## Errors still not fixed
 If you still cannot compile PhysiBoSS after trying our suggestions, please don't hesitate to contact us or create an issue request. And/or don't hesitate to use the [Docker image](https://github.com/gletort/PhysiBoSS/tree/master/Docker) !
