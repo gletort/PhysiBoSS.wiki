@@ -64,7 +64,7 @@ By default, all the mutation parameter value (<code>$Low_CASP8</code>...) are 0 
 &lt;/network&gt;
 </pre>
 for all cell lines and mutation introduced. 
-In this example, we have 3 cell lines, with one without mutation (WT, blue); one with CASP8 inhibited (survival favored, white); and one with CASP8 over-expressed (apoptosis favored, red).
+In this example, we have 3 cell lines, one without mutations (WT, blue); one with inhibited CASP8 (survival favored, white); and one with over-expressed CASP8 (apoptosis favored, red).
 </p>
 
 <h2>Run the simulation</h2>
