@@ -21,8 +21,9 @@ make
 
 ## Errors on Linux
 If you got errors while comiling MaBoSS library (first `make`), you might be lacking some required library (`yacc`, `flex` or `bison`).
-On ubuntu, you can install them with: `sudo apt-get install bison flex yacc`.
-On CentOS, you can directly install the development tools with `yum groupinstall -y "Development tools"` which allows you to install all necessary dependencies.
+On Ubuntu, you can install them with: `sudo apt-get install bison flex yacc`.
+We were able to directly compile it with `yum install -y make gcc flex bison gcc-c++` on Fedora 23.
+On CentOS, you can also directly install the development tools with `yum groupinstall -y "Development tools"` which allows you to install all necessary dependencies.
 
 ## Errors on MacOS
 You need to have a c++ compiler compatible with OpenMP. On MacOS, it is not always straightforward. If you got the error `-fopenmp not found` while compiling PhysiBoSS (second `make`), you need to install it. You can refer to this [page](http://www.mathcancer.org/blog/setting-up-gcc-openmp-on-osx-homebrew-edition/) for detailed tutorial on how setting up gcc with OpenMP support.
