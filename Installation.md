@@ -27,7 +27,10 @@ On CentOS, you can directly install the development tools with `yum groupinstall
 ## Errors on MacOS
 You need to have a c++ compiler compatible with OpenMP. On MacOS, it is not always straightforward. If you got the error `-fopenmp not found` while compiling PhysiBoSS (second `make`), you need to install it. You can refer to this [page](http://www.mathcancer.org/blog/setting-up-gcc-openmp-on-osx-homebrew-edition/) for detailed tutorial on how setting up gcc with OpenMP support.
 
-to write: g++-7 errors
+If, when compiling MaBoSS part, you got the error `Undefined symbols for architecture x86_64`, you may have to use `g++-7` instead of `g++`. For this change in the file `Makefile.maboss` the command `g++` to `g++-7`. Then you will have to compile PhysiBoSS with `make CC=g++-7` in the PhysiBoSS folder.
+
+NB: in MacOS system, on run time, you might get the warning `Warning: non reentrant random, may not work properly in multi-threaded mode`, which comes from the MaBoSS part. However, it had always run properly without issue despite this warning.
+
 
 ## Errors still not fixed
 If you still cannot compile PhysiBoSS after trying our suggestions, please don't hesitate to contact us or create an issue request. And/or don't hesitate to use the [Docker image](https://github.com/gletort/PhysiBoSS/tree/master/Docker) !
