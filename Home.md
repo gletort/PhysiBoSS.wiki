@@ -96,7 +96,10 @@ Plot a given time point</h2>
 Visualization</h2>
 <p>To visualize 3D+t results of the simulations, we used the software <code>Paraview</code> which allows for high flexibility and intereactive viewing options. We proposed within <code>PhysiBoSS</code> release paraview state files to directly set-up the visualization from <code>PhysiBoSS's</code> output files to <code>Paraview</code>. See the image below for an example of how using <code>Paraview</code> look with our state file proposed:</p>
 [[https://github.com/gletort/PhysiBoSS/blob/master/doc/imgs/paraview.png|alt=Visualization with Paraview]]
- 
+
+<p>
+If you have issue using our state files or if you want to modify the initial setting up, we explained the step to visualize the output files as spheres with Paraview in this <a class="el" href="Paraviewing">page</a>
+</p> 
 <h1>Examples</h1>
 <li>Step by step simulation of a sphere of 100 µm of radius of active cells, under TNF injection: <a class="el" href="Example_Spheroid_TNF">see here</a>.</li>
 <li>Step by step simulation of cell population with initial 'Hello World' shape, under TNF injection: <a class="el" href="Example_Hello_World">see here</a>.</li>
