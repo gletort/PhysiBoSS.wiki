@@ -1,5 +1,11 @@
 # How to use Paraview to visualize PhysiBoSS output
 
+[Use the prepared state files](#use-the-prepared-state-files)
+
+[Or do it all step by step](#or-do-it-all-step-by-step-how-to-configure-paraview-to-draw-points-as-spheres)
+ 
+[Save image/make movie](#save-image-or-make-movie)
+
 ## Use the prepared state files...
 As explained in the main page and example, you can directly use the customized paraview state files (with `File->Load State...`) to directly visualize the output with cells represented as colorfull spheres.
 
@@ -44,3 +50,6 @@ Now the settings are finished, and you should obtain the image below.
 </p>
 
 You can then choose the coloring of the cells according to one field (e.g. phase to see cell phase), change the colors scales, the background...
+
+## Save image or make movie
+To save the current visualisation as an image, go to `File->Save screenshot...`. To make a movie of all the time frames with the current setup, go to `File->Save Animation...` which will then write an image for each time point, in the same folder with the given name. To convert the stack of images to a movie, you can for example use `ffmpeg` with this [script](https://github.com/gletort/scripts/blob/master/seeing/movise.sh).
