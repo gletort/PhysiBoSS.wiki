@@ -13,7 +13,15 @@ Commands list:
 ~~~bash
 git clone https://github.com/gletort/PhysiBoSS.git
 cd PhysiBoSS
+make install
+~~~
+
+If it doesn't work, make it step by step until you reach the error:
+~~~bash
+git clone https://github.com/gletort/PhysiBoSS.git
+cd PhysiBoSS
 cd MaBoSS
+make clean
 make
 cd ..
 make
