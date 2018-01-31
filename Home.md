@@ -34,7 +34,7 @@ How to use</h1>
 <h2><a class="anchor" id="sub"></a>
 Compiling PhysiBoSS</h2>
 <p> PhysiBoSS should be compatible with most Linux and MacOS systems that have a C++ compiler with OpenMP support. For Windows operating system or others non compatible systems, a Docker version is available <a class="el" href="https://hub.docker.com/r/gletort/physiboss/">here</a>.</p>
-<p>First, clone the PhysiBoSS repository, and compile it by going into the <code>PhysiBoSS</code> directory and type `make install`. The executables will be created in the `bin` directory if all goes well. It requires a recent version of c++, at least c++11. <code>PhysiBoSS</code> can be compiled in Debug, Release or Proliling modes, to set in the <code>Makefile</code> file, default is Release mode which is the fastest one.</p>
+<p>First, clone the PhysiBoSS repository, and compile it by going into the <code>PhysiBoSS</code> directory and type <code>make install</code>. The executables will be created in the <code>bin</code> directory if all goes well. It requires a recent version of c++, at least c++11. <code>PhysiBoSS</code> can be compiled in Debug, Release or Proliling modes, to set in the <code>Makefile</code> file, default is Release mode which is the fastest one.</p>
 <p> Summary of the steps to download and install PhysiBoSS on Linux system:
 <pre>
 git clone https://github.com/gletort/PhysiBoSS.git
