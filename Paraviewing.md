@@ -1,5 +1,7 @@
 # How to use Paraview to visualize PhysiBoSS output
 
+[Paraview](https://www.paraview.org/) is a multi-platform visualisation software, that we used to render interactively our data files. Here we explained how to use it with PhysiBoSS results:
+
 [Use the prepared state files](#use-the-prepared-state-files)
 
 [Or do it all step by step](#or-do-it-all-step-by-step-how-to-configure-paraview-to-draw-points-as-spheres)
