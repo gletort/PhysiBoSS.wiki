@@ -1,6 +1,6 @@
 # Installing PhysiBoSS 
 
-PhysiBoSS requires moderatly recent version of C++ (at least c++11) and OpenMP support. Compilation of MaBoSS library requires `flex` and `bison` library, usually already present (and can be easily installed on e.g. Linux ubuntu with `sudo apt-get install bison flex`).
+PhysiBoSS requires moderatly recent version of C++ (at least c++11) and OpenMP support. Compilation of MaBoSS library requires `flex` and `bison` library, usually already present (and can be easily installed on e.g. Linux ubuntu with `sudo apt-get install bison flex` or `brew install bison`, `brew install flex` on MacOS).
 
 To install it on Unix system, from a Terminal:
 Clone the repository on your local machine, and go inside the main directory.
