@@ -6,10 +6,10 @@ The parameter file is composed of different parts, according to the type of para
 </p>
 
 
-* [Simulation](##simulation)
-* [Cell properties](##cell-properties)
-* [Network](##network)
-* [Initial configuration](##initial-configuration)
+* [Simulation](#-simulation-)
+* [Cell properties](#-cell-properties-)
+* [Network](#-network-)
+* [Initial configuration](#-initial-configuration-)
 
 ---
 <h2> Simulation </h2>
@@ -18,9 +18,9 @@ Parameters that refer to global properties of the simulation, e.g. the numerical
 
 | Parameter name | Default value (advised range) | Description |
 |:--------------:|:--------------:|:-----------:|
-| time_step | 0.01 min (0.001-1) | Diffusion time scale (smallest time scale). If no entities are diffusing, can be higher. From [1](#References)|
-| mechanics_time_step | 0.1 min (0.01-5) | Time scale of motion, cell volume changes. From [1](#References) |
-| cell_cycle_time_step | 6 min (0.5-10) | Cell cycle time scale, change of cell phase. From [1](#References) |
+| time_step | 0.01 min (0.001-1) | Diffusion time scale (smallest time scale). If no entities are diffusing, can be higher. From [1](#-references-)|
+| mechanics_time_step | 0.1 min (0.01-5) | Time scale of motion, cell volume changes. From [1](#-references-) |
+| cell_cycle_time_step | 6 min (0.5-10) | Cell cycle time scale, change of cell phase. From [1](#-references-) |
 | maximal time     | 4320 min | Duration of simulated time | 
 | output_intervals | 60 min | Frequency at which cells position and states are written to file. |
 | output_densities | 600 min | Frequency at which microenvironment densities concentration are written to file. |
@@ -28,7 +28,7 @@ Parameters that refer to global properties of the simulation, e.g. the numerical
 | write_ratio_voxels  | 0.5 (0-1) | Proportion of microenvironment voxel values to write to output files (writing all of them can be pretty heavy) |
 | number_of_threads | 10 | Number of threads for parallel computing. Depends on the machine used. | 
 | friction_passive_cells | 0.0001 (0.00001-1) | How easy will it be to move passive cells (if high, fixed cells). |	
-| mode_cell_cycle | 0 (0 or 1) | Mode of calculation of the cell cycle: 0, cycling is defined as in [1](#References). 1: cycling is dependant on the boolean network outputs. |
+| mode_cell_cycle | 0 (0 or 1) | Mode of calculation of the cell cycle: 0, cycling is defined as in [1](#-references-). 1: cycling is dependant on the boolean network outputs. |
 | number of densities | >= 1 | Number of diffusing entities. By default, there is just one (oxygen). |
 | density_*0* | oxygen | Name of the diffusing densities. Increment the indices in "density_0" to define more than 1 (e.g. `<density_1> tnf </density_1>`)... |		
 | bounding_box_xmin | -200 µm (10-10000) | Definition of the boundray box surrounding all the simulation space |
