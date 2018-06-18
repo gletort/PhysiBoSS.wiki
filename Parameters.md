@@ -74,5 +74,17 @@ Example of the `simulation` part of the parameter file:
 | membrane_shape | none | Addition of an outer "membrane" that constrains all the cells inside this geometry. Can be: `none`, `duct` or `sphere` |
 | membrane_length | 0 | If a shape is defined, length of the geometry (e.g. radius for the sphere) |
 
+Example of the initial configuration part of the parameter file:
+```xml
+<initial_configuration>
+	<load_cells_from_file> init.txt </load_cells_from_file>
+	<membrane_shape> sphere </membrane_shape>	
+	<membrane_length> 470 </membrane_length>
+	<oxygen_concentration> 40 </oxygen_concentration>
+	<tnf_concentration> 1 </tnf_concentration>	
+	<mode_injection> 1 </mode_injection>
+</initial_configuration>
+```
+
 <h2> References </h2>
 [1] Ghaffarizadeh A., Heiland R., Friedman S.H, Mumenthaler S.M. and Macklin P. PhysiCell : [an Open Source Physics-Based Cell Simulator for 3-D Multicellular Systems](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005991). Plos Computational Biology 2018
