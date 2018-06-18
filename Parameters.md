@@ -82,7 +82,15 @@ In this section of the parameter file, the properties common to all cells of one
 | contact_cell_cell_threshold | 1 (0-5) | Threshold of contact from which cell will be considered as having neighbor, for input of the boolean network. If 0, then the input "Neighbor" of the network will always be 1 |
 | contact_cell_ECM_threshold | 1 (0-5) | Threshold of contact between the cell and the ECM density from which cell will be considered as adhering to the matrix, for input of the boolean network. If 0, then the input "ECM" of the network will always be 1 |
 | *protein*_threshold | 1 (0-5) | Threshold of amount of *protein* bound to the cell (internal accumulator) above which the cell is considered to internalize this protein (input of the corresponding entity will be 1 in the boolean network). The name *protein* can be used to set the default for all densities. The name of a particular density can also be precised (e.g. `tnf_threshold`) |
+| cell_radius | 8.5 µm (1-30) | Radius of a cell, just after division (minimal radius). Default value corresponds at a 3T3 fibroblast cell |
+| nucleus_radius | 5 µm (0.5-10) | Radius of the nucleus of the cell, just after division |
+| fluid_fraction | 0.75 (0-1)  | Fraction of the cell that is liquid vs solid. See in [[1]](#-references-) |
+| phenotype_number | 0 (0;1;2;3;4) | Choice of cell phenotype (definition and properties of the cell phases). Available choices are: 0, MCF7 like cell as in [[1]](#-references-); 1, MCF7 with fast deaths; 2, MCF7 with a cycle duration of 24h; 3, 3T3 like cell; 4, G0 cells (cells cannot change phase, stay quiescents) |
+| secretion_rate | 1 | 0.1 fg/cell/min | Speed of a density production by a cell when the cell secretion is active. This value was chosen from a range of plausible value for TNF from [[3]](#-references-) | 
+| uptake_rate | 0.0025 /voxel/min | Quantity of density (e.g. TNF) consumed by a cell when it is available. Emperical value |
 
+
+Example of a cell properties definition:
 ```xml
 <cell_properties>
     <polarity_coefficient> 0.1 </polarity_coefficient>
@@ -156,3 +164,4 @@ Example of the initial configuration part of the parameter file:
 <h2> References </h2>
 [1] Ghaffarizadeh A., Heiland R., Friedman S.H, Mumenthaler S.M. and Macklin P. PhysiCell : [an Open Source Physics-Based Cell Simulator for 3-D Multicellular Systems](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005991). Plos Computational Biology 2018
 [2] P. Macklin, M.E. Edgerton, A.M. Thompson and V. Cristini. [Patient-calibrated agent-based modelling of ductal carcinoma in situ (DCIS): From microscopic measurements to macroscopic predictions of clinical progression](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3322268/). J Theor Biol. 2012.
+[3] Liu Y., Kwa T., Revzin A. Simultaneous detection of cell-secreted TNF-alpha and IFN-alpha using micropatterned aptamer-modified electrodes. Biomaterials. 2012.
