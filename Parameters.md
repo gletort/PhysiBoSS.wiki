@@ -71,10 +71,15 @@ In this section of the parameter file, the properties common to all cells of one
 | homotypic_adhesion_min | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of the same cell line (0 means cells ignore each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
 | homotypic_adhesion_max | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of the same cell line (0 means cells ignore each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
 | heterotypic_adhesion_min | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of different cell lines (0 means cells ignore each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
-| heterotypic_adhesion_max | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of different cell lines (0 means cells doesn't attract each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) | 
+| heterotypic_adhesion_max | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of different cell lines (0 means cells doesn't attract each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |
+|cell_cell_repulsion | 10 (0-50) | Hard-core repulsion coefficient of 2 cells that overlap. Discussed in [2](#-references-) |
 | ecm_adhesion_min | 0 (0-50) | Strength of cell adhesion to the ECM (depends also on the local ECM density). 0 means it does not adhere to the matrix. The value of this coefficient varies from min to max value according to its internal state (recruitment of integrins) |
 | ecm_adhesion_max | 0 (0-50) | Strength of cell adhesion to the ECM (depends also on the local ECM density). 0 means it does not adhere to the matrix. The value of this coefficient varies from min to max value according to its internal state (recruitment of integrins) |
-| ecm_degradation | 0 () ||
+| ecm_degradation | 0 (0-50) | Coefficient of cell degradation of the ECM (activity of the MMPs). Emperical unit |
+| cell_basement_membrane_repulsion | 10 (0-100) | Hard-core repulsion between membrane (if defined) and a cell. If 0, the cell ignore the outer membrane (can cross it). Discussed in [[2]](#-references-) |
+| cell_ecm_repulsion | 10 (0-100) | Hard-core repulsion between ECM and a cell. If 0, the cell ignore the ECM (can cross it). Similar to cell-basement membrane repulsion coefficient |
+| max_interaction_factor | 1.4 (1-2) | Factor of distance (compared to cell radius) until which a cell can reach (with filopodia for example). Discussed in [2](#-references-) |
+
  
 
 ```xml
