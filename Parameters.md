@@ -14,7 +14,7 @@ The parameter file is composed of different parts, according to the type of para
 ---
 <h2> Simulation </h2>
 
-Parameters that refer to global properties of the simulation, e.g. the numerical time step, are precised in the `simulation` parameters element. The table below gives the list of possible parameters that can be specified in this section.
+Parameters that refer to global properties of the simulation, e.g. the numerical time step, are precised in the `simulation` parameters element. The table below gives the list of possible parameters that can be specified in this section. We precised the default value that is used in PhysiBoSS, and when relevant, a range of plausible values for each parameter.
 
 | Parameter name | Default value (advised range) | Description |
 |:--------------:|:--------------:|:-----------:|
@@ -54,6 +54,54 @@ Example of the `simulation` part of the parameter file:
 	<density_1> tnf </density_1>
 	<write_ratio_voxels> 0.3 </write_ratio_voxels>
 </simulation>
+```
+
+---
+<h2> Cell properties </h2>
+In this section of the parameter file, the properties common to all cells of one cell line are given. This section will be repeated for each cell line (e.g. if you simulate a cell population composed of 2 different cell lines, there will be 2 `cell_properties` sections in the parameter file). The order in which the cell properties are given in the file correspond to the cell lines in the simulation (cell line 0, cell line 1...).  
+
+
+| Parameter name | Default value (advised range) | Description |
+|:--------------:|:--------------:|:-----------:|
+
+
+```xml
+<cell_properties>
+    <polarity_coefficient> 0.1 </polarity_coefficient>
+    <motility_amplitude_min> 0.01 </motility_amplitude_min>
+    <motility_amplitude_max> 0.01 </motility_amplitude_max>
+    <mode_motility> 1 </mode_motility>
+    <homotypic_adhesion_min> 2 </homotypic_adhesion_min>
+    ....
+    <phenotype_number> 3 </phenotype_number>
+    <secretion_rate> 0.1 </secretion_rate>
+</cell_properties>
+```
+
+```xml
+<network>
+	<network_update_step> 10 </network_update_step>
+	<mutation_0>
+		<symbol_name> $High_IKK </symbol_name>
+		<cell_line> 0 </cell_line>
+		<rate> 0.0 </rate>
+	</mutation_0>
+	<mutation_1>
+		<symbol_name> $High_IKK </symbol_name>
+		<cell_line> 1 </cell_line>
+		<rate> 1.0 </rate>
+	</mutation_1>
+	<mutation_2>
+		<symbol_name> $High_cFLIP </symbol_name>
+		<cell_line> 0 </cell_line>
+		<rate> 0.0 </rate>
+	</mutation_2>
+	<mutation_3>
+		<symbol_name> $High_cFLIP </symbol_name>
+		<cell_line> 1 </cell_line>
+		<rate> 1.0 </rate>
+	</mutation_3>
+</network>
 ```
 	
 ---
