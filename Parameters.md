@@ -18,9 +18,9 @@ Parameters that refer to global properties of the simulation, e.g. the numerical
 
 | Parameter name | Default value (advised range) | Description |
 |:--------------:|:--------------:|:-----------:|
-| time_step | 0.01 min (0.001-1) | Diffusion time scale (smallest time scale). If no entities are diffusing, can be higher. From [1](#-references-)|
-| mechanics_time_step | 0.1 min (0.01-5) | Time scale of motion, cell volume changes. From [1](#-references-) |
-| cell_cycle_time_step | 6 min (0.5-10) | Cell cycle time scale, change of cell phase. From [1](#-references-) |
+| time_step | 0.01 min (0.001-1) | Diffusion time scale (smallest time scale). If no entities are diffusing, can be higher. From [[1]](#-references-)|
+| mechanics_time_step | 0.1 min (0.01-5) | Time scale of motion, cell volume changes. From [[1]](#-references-) |
+| cell_cycle_time_step | 6 min (0.5-10) | Cell cycle time scale, change of cell phase. From [[1]](#-references-) |
 | maximal time     | 4320 min | Duration of simulated time | 
 | output_intervals | 60 min | Frequency at which cells position and states are written to file. |
 | output_densities | 600 min | Frequency at which microenvironment densities concentration are written to file. |
@@ -28,7 +28,7 @@ Parameters that refer to global properties of the simulation, e.g. the numerical
 | write_ratio_voxels  | 0.5 (0-1) | Proportion of microenvironment voxel values to write to output files (writing all of them can be pretty heavy) |
 | number_of_threads | 10 | Number of threads for parallel computing. Depends on the machine used. | 
 | friction_passive_cells | 0.0001 (0.00001-1) | How easy will it be to move passive cells (if high, fixed cells). |	
-| mode_cell_cycle | 0 (0 or 1) | Mode of calculation of the cell cycle: 0, cycling is defined as in [1](#-references-). 1: cycling is dependant on the boolean network outputs. |
+| mode_cell_cycle | 0 (0 or 1) | Mode of calculation of the cell cycle: 0, cycling is defined as in [[1)](#-references-). 1: cycling is dependant on the boolean network outputs. |
 | number of densities | >= 1 | Number of diffusing entities. By default, there is just one (oxygen). |
 | density_*0* | oxygen | Name of the diffusing densities. Increment the indices in "density_0" to define more than 1 (e.g. `<density_1> tnf </density_1>`)... |		
 | bounding_box_xmin | -200 µm (10-10000) | Definition of the boundray box surrounding all the simulation space |
@@ -68,19 +68,20 @@ In this section of the parameter file, the properties common to all cells of one
 | polarity_coefficient | 0 (0-1) | Amount of polarization of the cell: if 0, movement is totally random. If 1, movement is totally defined by the cell's current polarity axis |
 | persistence | 0.5 (0.0001-1000) | Persistence of the polarity axis: when value is high, cell will keep its polarity axis constant for a long time. For low value, it will aligned to its previous velocity very fast |
 | mode_motility | 0 (0 or 1) | How motility is calculated. If 0, motion is always random. If 1, motion is biaised towards its polarity axis according to its polarization coefficient | 
-| homotypic_adhesion_min | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of the same cell line (0 means cells ignore each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
-| homotypic_adhesion_max | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of the same cell line (0 means cells ignore each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
-| heterotypic_adhesion_min | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of different cell lines (0 means cells ignore each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
-| heterotypic_adhesion_max | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of different cell lines (0 means cells doesn't attract each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |
-|cell_cell_repulsion | 10 (0-50) | Hard-core repulsion coefficient of 2 cells that overlap. Discussed in [2](#-references-) |
+| homotypic_adhesion_min | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of the same cell line (0 means cells ignore each other). Discussed in [[2]](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
+| homotypic_adhesion_max | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of the same cell line (0 means cells ignore each other). Discussed in [[2]](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
+| heterotypic_adhesion_min | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of different cell lines (0 means cells ignore each other). Discussed in [[2]](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
+| heterotypic_adhesion_max | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of different cell lines (0 means cells doesn't attract each other). Discussed in [[2]](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |
+|cell_cell_repulsion | 10 (0-50) | Hard-core repulsion coefficient of 2 cells that overlap. Discussed in [[2]](#-references-) |
 | ecm_adhesion_min | 0 (0-50) | Strength of cell adhesion to the ECM (depends also on the local ECM density). 0 means it does not adhere to the matrix. The value of this coefficient varies from min to max value according to its internal state (recruitment of integrins) |
 | ecm_adhesion_max | 0 (0-50) | Strength of cell adhesion to the ECM (depends also on the local ECM density). 0 means it does not adhere to the matrix. The value of this coefficient varies from min to max value according to its internal state (recruitment of integrins) |
 | ecm_degradation | 0 (0-50) | Coefficient of cell degradation of the ECM (activity of the MMPs). Emperical unit |
 | cell_basement_membrane_repulsion | 10 (0-100) | Hard-core repulsion between membrane (if defined) and a cell. If 0, the cell ignore the outer membrane (can cross it). Discussed in [[2]](#-references-) |
 | cell_ecm_repulsion | 10 (0-100) | Hard-core repulsion between ECM and a cell. If 0, the cell ignore the ECM (can cross it). Similar to cell-basement membrane repulsion coefficient |
-| max_interaction_factor | 1.4 (1-2) | Factor of distance (compared to cell radius) until which a cell can reach (with filopodia for example). Discussed in [2](#-references-) |
-
- 
+| max_interaction_factor | 1.4 (1-2) | Factor of distance (compared to cell radius) until which a cell can reach (with filopodia for example). Discussed in [[2]](#-references-) |
+| contact_cell_cell_threshold | 1 (0-5) | Threshold of contact from which cell will be considered as having neighbor, for input of the boolean network. If 0, then the input "Neighbor" of the network will always be 1 |
+| contact_cell_ECM_threshold | 1 (0-5) | Threshold of contact between the cell and the ECM density from which cell will be considered as adhering to the matrix, for input of the boolean network. If 0, then the input "ECM" of the network will always be 1 |
+| *protein*_threshold | 1 (0-5) | Threshold of amount of *protein* bound to the cell (internal accumulator) above which the cell is considered to internalize this protein (input of the corresponding entity will be 1 in the boolean network). The name *protein* can be used to set the default for all densities. The name of a particular density can also be precised (e.g. `tnf_threshold`) |
 
 ```xml
 <cell_properties>
