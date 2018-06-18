@@ -6,10 +6,10 @@ The parameter file is composed of different parts, according to the type of para
 </p>
 
 
-* [Simulation](#simulation)
-* [Cell properties](#cell-properties)
-* [Network](#network)
-* [Initial configuration](#initial-configuration)
+* [Simulation](##simulation)
+* [Cell properties](##cell-properties)
+* [Network](##network)
+* [Initial configuration](##initial-configuration)
 
 ---
 <h2> Simulation </h2>
