@@ -63,7 +63,19 @@ In this section of the parameter file, the properties common to all cells of one
 
 | Parameter name | Default value (advised range) | Description |
 |:--------------:|:--------------:|:-----------:|
-
+| motility_amplitude_min | 5 (0.0001-20) | Mobility of the cell, varying from min value to max according to cell's internal state. Empirical unit: 0.0001 very slow (fixed), 20 fast motion |
+| motility_amplitude_max | 5 (0.0001-20) | Mobility of the cell, varying from min value to max according to cell's internal state. Empirical unit: 0.0001 very slow (fixed), 20 fast motion |
+| polarity_coefficient | 0 (0-1) | Amount of polarization of the cell: if 0, movement is totally random. If 1, movement is totally defined by the cell's current polarity axis |
+| persistence | 0.5 (0.0001-1000) | Persistence of the polarity axis: when value is high, cell will keep its polarity axis constant for a long time. For low value, it will aligned to its previous velocity very fast |
+| mode_motility | 0 (0 or 1) | How motility is calculated. If 0, motion is always random. If 1, motion is biaised towards its polarity axis according to its polarization coefficient | 
+| homotypic_adhesion_min | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of the same cell line (0 means cells ignore each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
+| homotypic_adhesion_max | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of the same cell line (0 means cells ignore each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
+| heterotypic_adhesion_min | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of different cell lines (0 means cells ignore each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) |  
+| heterotypic_adhesion_max | 0.17 (0-10) | Cell-cell adhesion coefficient, for cells of different cell lines (0 means cells doesn't attract each other). Discussed in [2](#-references-). The value of the coefficient varies from min to max value according to its internal state (recruitment of cadherins) | 
+| ecm_adhesion_min | 0 (0-50) | Strength of cell adhesion to the ECM (depends also on the local ECM density). 0 means it does not adhere to the matrix. The value of this coefficient varies from min to max value according to its internal state (recruitment of integrins) |
+| ecm_adhesion_max | 0 (0-50) | Strength of cell adhesion to the ECM (depends also on the local ECM density). 0 means it does not adhere to the matrix. The value of this coefficient varies from min to max value according to its internal state (recruitment of integrins) |
+| ecm_degradation | 0 () ||
+ 
 
 ```xml
 <cell_properties>
@@ -137,3 +149,4 @@ Example of the initial configuration part of the parameter file:
 ---
 <h2> References </h2>
 [1] Ghaffarizadeh A., Heiland R., Friedman S.H, Mumenthaler S.M. and Macklin P. PhysiCell : [an Open Source Physics-Based Cell Simulator for 3-D Multicellular Systems](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005991). Plos Computational Biology 2018
+[2] P. Macklin, M.E. Edgerton, A.M. Thompson and V. Cristini. [Patient-calibrated agent-based modelling of ductal carcinoma in situ (DCIS): From microscopic measurements to macroscopic predictions of clinical progression](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3322268/). J Theor Biol. 2012.
