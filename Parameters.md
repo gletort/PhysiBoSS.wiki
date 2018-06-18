@@ -11,6 +11,7 @@ The parameter file is composed of different parts, according to the type of para
 * [Network](#network)
 * [Initial configuration](#initial-configuration)
 
+---
 <h2> Simulation </h2>
 
 Parameters that refer to global properties of the simulation, e.g. the numerical time step, are precised in the `simulation` parameters element. The table below gives the list of possible parameters that can be specified in this section.
@@ -55,7 +56,7 @@ Example of the `simulation` part of the parameter file:
 </simulation>
 ```
 	
-
+---
 <h2> Initial configuration </h2>
 
 | Parameter name | Default value (advised range) | Description |
@@ -85,6 +86,6 @@ Example of the initial configuration part of the parameter file:
 	<mode_injection> 1 </mode_injection>
 </initial_configuration>
 ```
-
+---
 <h2> References </h2>
 [1] Ghaffarizadeh A., Heiland R., Friedman S.H, Mumenthaler S.M. and Macklin P. PhysiCell : [an Open Source Physics-Based Cell Simulator for 3-D Multicellular Systems](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005991). Plos Computational Biology 2018
