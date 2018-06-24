@@ -86,8 +86,8 @@ In this section of the parameter file, the properties common to all cells of one
 | nucleus_radius | 5 µm (0.5-10) | Radius of the nucleus of the cell, just after division |
 | fluid_fraction | 0.75 (0-1)  | Fraction of the cell that is liquid vs solid. See in [[1]](#-references-) |
 | phenotype_number | 0 (0;1;2;3;4) | Choice of cell phenotype (definition and properties of the cell phases). Available choices are: 0, MCF7 like cell as in [[1]](#-references-); 1, MCF7 with fast deaths; 2, MCF7 with a cycle duration of 24h; 3, 3T3 like cell; 4, G0 cells (cells cannot change phase, stay quiescents) |
-| secretion_rate | 1 | 0.1 fg/cell/min | Speed of a density production by a cell when the cell secretion is active. This value was chosen from a range of plausible value for TNF from [[3]](#-references-) | 
-| uptake_rate | 0.0025 /voxel/min | Quantity of density (e.g. TNF) consumed by a cell when it is available. Emperical value |
+| secretion_rate | 0.1 fg/cell/min (0-5)| Speed of a density production by a cell when the cell secretion is active. This value was chosen from a range of plausible value for TNF from [[3]](#-references-) | 
+| uptake_rate | 0.0025 /voxel/min (0-0.1) | Quantity of density (e.g. TNF) consumed by a cell when it is available. Emperical value |
 
 
 Example of a cell properties definition:
@@ -103,6 +103,18 @@ Example of a cell properties definition:
     <secretion_rate> 0.1 </secretion_rate>
 </cell_properties>
 ```
+---
+<h2> Network </h2>
+In this section of the parameter file, we defined the properties relative to the boolean network computation. The majority of the parameters concerning the boolean network structure are defined in the MaBoSS network files, with the MaBoSS conventions. Here, the parameters that can be defined are those specific to PhysiBoSS simulations: update time step of the network and the definition of mutation specific to each cell line. Indeed, in this version of PhysiBoSS, the same MaBoSS configuration files are used for all cell lines, but the parameters as the transition rates can be varied accross cell lines to simulate mutations in specific genes up(or down)-regulations.
+
+
+| Parameter name | Default value (advised range) | Description |
+|:--------------:|:--------------:|:-----------:|
+| network_update_step | 10 min (0.1-100) | Frequency of updates of the network state. Compute a given number of MaBoSS iterations (defined in MaBoSS files) every `network_update_step` times. |
+| mutation_*0* | | Definition of a mutation: change the transition rate for one gene up(down)-regulation for one cell line |
+| mutation_*0*->symbol_name | e.g. $High_IKK | Defines the transition rate value to change. Must be defined in the MaBoSS network file with the exact same name |
+| mutation_*0*->cell_line | 0 (0,1,2...) | Defines for which cell line this value of the transition rate is defined |
+|mutation_*0*->rate | 0.0 (0-1 in general) | The value of the transition rate (0 will never happen, 1 is default speed) |
 
 ```xml
 <network>
@@ -135,17 +147,17 @@ Example of a cell properties definition:
 
 | Parameter name | Default value (advised range) | Description |
 |:--------------:|:--------------:|:-----------:|
-| sphere_radius | 100 µm (10-10000) | If no initial file is provided, length of the initial sphere of cells to create |
+| sphere_radius | 100 µm (10-10000) | If no initial file is provided, length of the initial sphere of cells to create. To choose from experimental conditions to mimick. |
 | load_cells_from_file | init.txt | Name of the file containing the initial position of all the cells |
 | create_ecm_from_file | ecm.txt | Name of the file containing the initial value of ECM concentrations (must contains a list of position (x,y,z) and density value). |
-| number_of_passive_celles | 0 | If no initial file is provided, number of passive cells to add (around the active cells sphere) |
-| time_passive_cells | 1000000 min| Change the repulsive capacity of the passive cells during the simulation, after the time given (before not repulsing=phantom cells, after repulsing cells=obstacle). By default, value above max time of simulation: no change |
+| number_of_passive_celles | 0 (0-100000) | If no initial file is provided, number of passive cells to add (around the active cells sphere). |
+| time_passive_cells | 1000000 min (0-maxtime)| Change the repulsive capacity of the passive cells during the simulation, after the time given (before not repulsing=phantom cells, after repulsing cells=obstacle). By default, value above max time of simulation: no change |
 | mode_injection | -1 (-1 or 0 or 1) | How injection of a density is simulated. Options are: -1, no injection; 0, injection in all the voxels of the space; 1; injection only in the voxels at the outer boundary of the space | 
-| time_add_egf | 1000000 min | Time interval between EGF injection (default value is higher than simulation maximal time, so no injection) |
-| time_add_tnf | 1000000 min | Time interval between TNF injection (default value is higher than simulation maximal time, so no injection) |
-| duration_add_tnf | 10 min | Duration of the pulse injection when there is injection to do |
-| time_remove_tnf  | 1000000 min | Time at which to clear the microenvironment of all TNF (corresponding by example to a change of solution) |
-| *densityName*_concentration | 7.2 fg/µm^3 |Concentration of injected density (name of the density followed by `_concentration`: e.g. `tnf_concentration`) | 
+| time_add_egf | 1000000 min (0-maxtime)| Time interval between EGF injection (default value is higher than simulation maximal time, so no injection) |
+| time_add_tnf | 1000000 min (0-maxtime)| Time interval between TNF injection (default value is higher than simulation maximal time, so no injection) |
+| duration_add_tnf | 10 min (0-maxtime)| Duration of the pulse injection when there is injection to do |
+| time_remove_tnf  | 1000000 min (0-maxtime)| Time at which to clear the microenvironment of all TNF (corresponding by example to a change of solution) |
+| *densityName*_concentration | 7.2 fg/µm^3 (0-100)|Concentration of injected density (name of the density followed by `_concentration`: e.g. `tnf_concentration`) | 
 | membrane_shape | none | Addition of an outer "membrane" that constrains all the cells inside this geometry. Can be: `none`, `duct` or `sphere` |
 | membrane_length | 0 | If a shape is defined, length of the geometry (e.g. radius for the sphere) |
 
