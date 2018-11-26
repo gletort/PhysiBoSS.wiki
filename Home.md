@@ -131,7 +131,9 @@ Availability/License</h1>
  For MaBoSS: </li>
 <li><a href="http://maboss.curie.fr">MaBoSS website </a> </li>
 <li>MaBoSS publication: Stoll G, Viara E, Barillot E, Calzone L. Continuous time Boolean modeling for biological signaling: application of Gillespie algorithm. BMC Syst Biol. 2012 Aug 29;6:116. doi: 10.1186/1752-0509-6-116. </li>
-<li><a href="http://sysbio.curie.fr">Our team </a> <br/>
+<li><a href="http://sysbio.curie.fr">Our team </a> 
+<li>PhysiBoSS publication: Letort G, Montagud A, Stoll G, Heiland R, Barillot E, Macklin P, Zinovyev A, Calzone L . <a href="https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty766/5087713"> PhysiBoSS: a multi-scale agent-based modelling framework integrating physical dimension and cell signalling. </a> Bioinformatics, bty766, doi:10.1093/bioinformatics/bty766
+</li><br/>
  <br/>
  <dl class="section author"><dt>Author</dt><dd>Contact for comments/questions: <br/>
  Gaelle Letort, Institut Curie, U900. <br/>
