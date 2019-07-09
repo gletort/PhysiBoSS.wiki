@@ -153,10 +153,9 @@ In this section of the parameter file, we defined the properties relative to the
 | number_of_passive_celles | 0 (0-100000) | If no initial file is provided, number of passive cells to add (around the active cells sphere). |
 | time_passive_cells | 1000000 min (0-maxtime)| Change the repulsive capacity of the passive cells during the simulation, after the time given (before not repulsing=phantom cells, after repulsing cells=obstacle). By default, value above max time of simulation: no change |
 | mode_injection | -1 (-1 or 0 or 1) | How injection of a density is simulated. Options are: -1, no injection; 0, injection in all the voxels of the space; 1; injection only in the voxels at the outer boundary of the space | 
-| time_add_egf | 1000000 min (0-maxtime)| Time interval between EGF injection (default value is higher than simulation maximal time, so no injection) |
-| time_add_tnf | 1000000 min (0-maxtime)| Time interval between TNF injection (default value is higher than simulation maximal time, so no injection) |
-| duration_add_tnf | 10 min (0-maxtime)| Duration of the pulse injection when there is injection to do |
-| time_remove_tnf  | 1000000 min (0-maxtime)| Time at which to clear the microenvironment of all TNF (corresponding by example to a change of solution) |
+| time_add_*densityName* | 1000000 min (0-maxtime)| Time interval between density injection (e.g. TNF injection) (default value is higher than simulation maximal time, so no injection) |
+| duration_add_*densityName* | 10 min (0-maxtime)| Duration of the pulse injection when there is injection to do |
+| time_remove_*densityName*  | 1000000 min (0-maxtime)| Time at which to clear the microenvironment of all the density (e.g. TNF) (corresponding by example to a washout/change of solution) |
 | *densityName*_concentration | 7.2 fg/µm^3 (0-100)|Concentration of injected density (name of the density followed by `_concentration`: e.g. `tnf_concentration`) | 
 | membrane_shape | none | Addition of an outer "membrane" that constrains all the cells inside this geometry. Can be: `none`, `duct` or `sphere` |
 | membrane_length | 0 | If a shape is defined, length of the geometry (e.g. radius for the sphere) |
