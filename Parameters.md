@@ -174,7 +174,7 @@ Example of the initial configuration part of the parameter file:
 ---
 <h2> References </h2>
 
-[1] Ghaffarizadeh A., Heiland R., Friedman S.H, Mumenthaler S.M. and Macklin P. PhysiCell : [an Open Source Physics-Based Cell Simulator for 3-D Multicellular Systems](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005991). Plos Computational Biology 2018
+[1] Ghaffarizadeh A., Heiland R., Friedman S.H, Mumenthaler S.M. and Macklin P. [PhysiCell : an Open Source Physics-Based Cell Simulator for 3-D Multicellular Systems](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005991). Plos Computational Biology 2018
 
 [2] P. Macklin, M.E. Edgerton, A.M. Thompson and V. Cristini. [Patient-calibrated agent-based modelling of ductal carcinoma in situ (DCIS): From microscopic measurements to macroscopic predictions of clinical progression](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3322268/). J Theor Biol. 2012.
 
